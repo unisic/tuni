@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+#
+# Uses the org-wide CodeRabbit defaults from github.com/unisic/coderabbit.
+# This file must exist: without it a repository on the central config does
+# not read its own AGENTS.md / CLAUDE.md as review guidelines.
+inheritance: true
