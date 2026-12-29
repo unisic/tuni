@@ -1897,6 +1897,10 @@ impl TuniWindow {
         // `support_url`: libadwaita titles that row "Support Questions", which
         // promises help, not a place to chip in.
         about.add_link("Support Tuni", "https://github.com/sponsors/D3anDark");
+        about.add_link(
+            "Support Tuni with Stripe",
+            "https://buy.stripe.com/fZu5kDaeZ12n7oncbx3cc01",
+        );
         about.present(Some(self));
     }
 

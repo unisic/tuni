@@ -75,7 +75,8 @@
         phone remote or a script of your own.</p>
         <p>A window left open all day no longer crashes after about eight
         hours, and a crash no longer loses the projects and tabs opened since
-        the last close. The About window links to GitHub Sponsors.</p>
+        the last close. The About window links to GitHub Sponsors, and to
+        Stripe for a payment without a GitHub account.</p>
       </description>
     </release>
     <release version="1.8.2" date="2026-11-04">
