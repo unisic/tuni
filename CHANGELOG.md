@@ -9,7 +9,7 @@ in `data/dev.unisic.Tuni.metainfo.xml`.
 
 ### Added
 
-- The About window links to Ko-fi, for anyone who wants to support
+- The About window has a Support Tuni link, for anyone who wants to support
   Tuni's development.
 - Remote Control, in Preferences and off until turned on, puts
   `dev.unisic.Tuni.Remote` on the session bus: a program running as you can
