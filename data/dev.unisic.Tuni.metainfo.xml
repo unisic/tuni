@@ -38,7 +38,7 @@
   <url type="homepage">https://github.com/unisic/tuni</url>
   <url type="bugtracker">https://github.com/unisic/tuni/issues</url>
   <url type="vcs-browser">https://github.com/unisic/tuni</url>
-  <url type="donation">https://buy.stripe.com/fZu5kDaeZ12n7oncbx3cc01</url>
+  <url type="donation">https://github.com/sponsors/D3anDark</url>
 
   <content_rating type="oars-1.1"/>
 
@@ -75,7 +75,7 @@
         phone remote or a script of your own.</p>
         <p>A window left open all day no longer crashes after about eight
         hours, and a crash no longer loses the projects and tabs opened since
-        the last close. The About window links to a support page on Stripe.</p>
+        the last close. The About window links to GitHub Sponsors.</p>
       </description>
     </release>
     <release version="1.8.2" date="2026-11-04">
